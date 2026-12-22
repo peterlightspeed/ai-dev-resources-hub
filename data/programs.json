@@ -1,0 +1,139 @@
+[
+ {
+  "title": "Google Gemini Student Plan",
+  "provider": "Google",
+  "description": "One year of a Google AI student plan at no cost. The plan differs by country (AI Plus in Nigeria, AI Pro in the US) and renews as a paid plan unless cancelled.",
+  "eligibility": "Verified university or college students aged 18+ in eligible countries; payment method required",
+  "officialLink": "https://gemini.google/students/",
+  "category": "Students",
+  "status": "Redeem by 31 Dec 2026",
+  "featured": true,
+  "popularity": 92,
+  "logo": "",
+  "tags": [
+   "Students",
+   "Gemini"
+  ],
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "title": "Claude for Open Source",
+  "provider": "Anthropic",
+  "description": "Six months of Claude Ultra at no cost for open-source contributors.",
+  "eligibility": "Maintainers, core or active contributors meeting Anthropic's criteria; others may still apply",
+  "officialLink": "https://claude.com/contact-sales/claude-for-oss",
+  "category": "Open Source",
+  "status": "Check status",
+  "featured": true,
+  "popularity": 95,
+  "logo": "",
+  "tags": [
+   "Open Source"
+  ],
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "title": "Codex for Open Source",
+  "provider": "OpenAI",
+  "description": "Six months of ChatGPT Pro with Codex for selected maintainers, plus possible API credits and Codex Security access.",
+  "eligibility": "Primary or core maintainers of public projects; reviewed on a rolling basis",
+  "officialLink": "https://openai.com/form/codex-for-oss",
+  "category": "Open Source",
+  "status": "Open",
+  "featured": true,
+  "popularity": 85,
+  "logo": "",
+  "tags": [
+   "Open Source"
+  ],
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "title": "GitHub Student Developer Pack",
+  "provider": "GitHub",
+  "description": "Developer tools and offers for verified students.",
+  "eligibility": "Verified students",
+  "officialLink": "https://education.github.com/pack",
+  "category": "Students",
+  "status": "Open",
+  "featured": true,
+  "popularity": 100,
+  "logo": "",
+  "tags": [
+   "Students"
+  ],
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "title": "GitHub Copilot",
+  "provider": "GitHub",
+  "description": "AI coding assistant with a free tier and paid plans.",
+  "eligibility": "Anyone; extra benefits for students and some maintainers",
+  "officialLink": "https://github.com/features/copilot",
+  "category": "Subscriptions",
+  "status": "Open",
+  "featured": false,
+  "popularity": 90,
+  "logo": "",
+  "tags": [
+   "Subscriptions"
+  ],
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "title": "Microsoft for Startups",
+  "provider": "Microsoft",
+  "description": "Azure credits and startup resources (includes the former Founders Hub).",
+  "eligibility": "Startups meeting Microsoft's criteria",
+  "officialLink": "https://www.microsoft.com/startups",
+  "category": "Startups",
+  "status": "Open",
+  "featured": false,
+  "popularity": 80,
+  "logo": "",
+  "tags": [
+   "Startups"
+  ],
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "title": "Google for Startups Cloud Program",
+  "provider": "Google",
+  "description": "Google Cloud credits, with a larger tier for AI startups.",
+  "eligibility": "Eligible early-stage startups",
+  "officialLink": "https://cloud.google.com/startup",
+  "category": "Cloud Credits",
+  "status": "Open",
+  "featured": true,
+  "popularity": 88,
+  "logo": "",
+  "tags": [
+   "Cloud Credits"
+  ],
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "title": "AWS Activate",
+  "provider": "Amazon",
+  "description": "AWS credits and technical resources for startups.",
+  "eligibility": "Eligible startups",
+  "officialLink": "https://aws.amazon.com/activate/",
+  "category": "Cloud Credits",
+  "status": "Open",
+  "featured": false,
+  "popularity": 75,
+  "logo": "",
+  "tags": [
+   "Cloud Credits"
+  ],
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ }
+]

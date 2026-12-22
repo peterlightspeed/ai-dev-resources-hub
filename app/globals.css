@@ -1,0 +1,15 @@
+@import "tailwindcss";
+html{scroll-behavior:smooth;color-scheme:dark}
+body{background:#05060a;color:#f5f7ff}
+section{max-width:72rem;margin:auto;padding:4rem 1.25rem;scroll-margin-top:4rem}
+h2{font-size:1.875rem;font-weight:650;margin-bottom:1.5rem}
+.card{border:1px solid transparent;border-radius:1rem;background:linear-gradient(#0c0e17,#0c0e17) padding-box,linear-gradient(140deg,#3b82f680,#ffffff14,#8b5cf680) border-box}
+.card:hover{box-shadow:0 0 32px #6366f133}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:.4rem;border-radius:.6rem;background:#f5f7ff;color:#05060a;padding:.6rem 1rem;font-weight:600}
+.field{background:#0c0e17;border:1px solid #ffffff26;border-radius:.6rem;padding:.6rem .8rem;min-width:0}
+.grid-cards{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
+.hero{background:radial-gradient(50% 60% at 20% 20%,#2563eb55,transparent),radial-gradient(50% 60% at 80% 30%,#7c3aed55,transparent),linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/48px 48px;animation:glow 8s ease-in-out infinite alternate}
+.pop{animation:pop .4s ease-out}
+@keyframes glow{to{filter:hue-rotate(30deg)}}
+@keyframes pop{from{transform:scale(.8);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
