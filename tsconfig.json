@@ -2,7 +2,7 @@
   "compilerOptions": {
     "target": "ES2022",
     "lib": [
-      "dom",
+      "dom", "dom.iterable",
       "es2022"
     ],
     "strict": true,
