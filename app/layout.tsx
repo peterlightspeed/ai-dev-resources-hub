@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
 import { site } from "@/lib/site";
@@ -12,7 +13,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <html lang="en"><body className={font.className} id="top">
       <header className="sticky top-0 z-10 border-b border-white/10 bg-black/60 backdrop-blur">
         <nav className="mx-auto flex max-w-6xl flex-wrap items-center gap-4 p-4 text-sm">
-          <a href="/" className="mr-auto font-bold">AI Dev Hub</a>{links}<a className="btn" href="/#programs">Explore Programs</a>
+          <Link href="/" className="mr-auto font-bold">AI Dev Hub</Link>{links}<Link className="btn" href="/#programs">Explore Programs</Link>
         </nav>
       </header>
       <main>{children}</main>
